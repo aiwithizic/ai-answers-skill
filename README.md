@@ -1,4 +1,4 @@
-# AI Answers for Beginners — a free Claude skill
+# AI Answers for Beginners: a free Claude skill
 
 Turns your Claude into a patient teacher for the AI questions you feel dumb asking.
 
@@ -29,9 +29,9 @@ folder as a skill (zip it first if asked).
 
 ## What's in the box
 
-- `SKILL.md` — the instructions: answer shape, the no-jargon and no-hype rules,
+- `SKILL.md`: the instructions. Answer shape, the no-jargon and no-hype rules,
   and the questions beginners actually ask
-- `dictionary.json` — 87 AI terms in plain English (same source as
+- `dictionary.json`: 87 AI terms in plain English (same source as
   [aiwithizic.com/dictionary](https://www.aiwithizic.com/dictionary))
 
 ## Honest notes
@@ -41,5 +41,5 @@ folder as a skill (zip it first if asked).
 - It does not make Claude smarter. It changes how Claude explains, which for a
   beginner is most of the battle.
 
-Free, no email wall, no catch. Built by Izic — one practical AI tip a week at
+Free, no email wall, no catch. Built by Izic. One practical AI tip a week at
 [aiwithizic.com](https://www.aiwithizic.com).
